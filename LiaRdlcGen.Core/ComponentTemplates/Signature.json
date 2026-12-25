@@ -1,0 +1,71 @@
+{
+  "templates": [
+    {
+      "type": "signatureHeader",
+      "reportItem": {
+        "type": "textbox",
+        "name": "signatureHeader",
+        "height": "0.5cm",
+        "width": "5cm",
+        "canGrow": true,
+        "keepTogether": true,
+        "paragraphs": [
+          {
+            "textRuns": [
+              {
+                "value": "Signature",
+                "style": {
+                  "fontFamily": "Times New Roman",
+                  "fontSize": "12pt",
+                  "fontWeight": "Bold"
+                }
+              }
+            ],
+            "style": { "textAlign": "Center" }
+          }
+        ],
+        "style": {
+          "verticalAlign": "Middle",
+          "border": { "style": "None" },
+          "paddingLeft": "0.1cm",
+          "paddingRight": "0.1cm",
+          "paddingTop": "0.1cm",
+          "paddingBottom": "0.1cm"
+        }
+      }
+    },
+    {
+      "type": "signatureFullname",
+      "reportItem": {
+        "type": "textbox",
+        "name": "signatureFullname",
+        "height": "0.5cm",
+        "width": "5cm",
+        "canGrow": true,
+        "keepTogether": true,
+        "paragraphs": [
+          {
+            "textRuns": [
+              {
+                "value": "&signatureFullname",
+                "style": {
+                  "fontFamily": "Times New Roman",
+                  "fontStyle": "Italic"
+                }
+              }
+            ],
+            "style": { "textAlign": "Center" }
+          }
+        ],
+        "style": {
+          "verticalAlign": "Middle",
+          "border": { "style": "None" },
+          "paddingLeft": "0.1cm",
+          "paddingRight": "0.1cm",
+          "paddingTop": "0.1cm",
+          "paddingBottom": "0.1cm"
+        }
+      }
+    }
+  ]
+}
